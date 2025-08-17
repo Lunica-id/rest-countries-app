@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rest Countries application</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://kit.fontawesome.com/20b7c06391.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    </head>
+    <body>
+        <h1>Country information Search</h1>
+
+        <div class="flex-wrapper">
+            <input type="text" id="countryInput" placeholder="enter country name">
+            <button id="searchButton">Search</button>
+        </div>
+        <ul id="suggestions" style="display: none;"></ul>
+        <div id="result" class="no-border"></div>
+
+        <script src="script.js"></script>
+        <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    </body>
+</html>

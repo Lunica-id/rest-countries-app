@@ -1,0 +1,106 @@
+*, ::before, ::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: rgb(231, 221, 202);
+}
+
+h1 {
+    text-align: center;
+    font-size: 35px;
+}
+
+.flex-wrapper {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+#countryInput {
+    width: 300px;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 3px;
+    border: 1px solid #636363;
+}
+
+#searchButton {
+    padding: 5px 20px;
+    font-size: 19px;
+    background-color: #263f4d;
+    border: 1px solid #636363;
+    border-radius: 3px;
+    color: rgb(221, 221, 221);
+}
+
+#suggestions {
+    margin: 20px auto 25px auto;
+    width: 80vw;
+}
+
+.countrySuggestions::marker {
+    font-size: 10px;
+}
+
+.search-area {
+    margin-bottom: 20px;
+}
+
+#result {
+    padding: 8px 25px;
+    margin: 10px auto;
+    border-radius: 3px;
+    background-color: rgb(238, 233, 224);
+    box-shadow: 2px 2px 3px #88888841;
+    max-width: 780px;
+    width: 90%;
+}
+
+.no-border {
+    border: none !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.info {
+    font-size: 18px;
+}
+
+#flag {
+    border: 1px solid #ccc;
+    margin: 5px;
+    max-width: 80%;
+}
+
+#map {
+    height: 500px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .flex-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    #countryInput {
+        width: 90%;
+        padding: 10px 20px;
+        font-size: 25px;
+    }
+
+    #searchButton {
+        width: 89%;
+        padding: 5px;
+        font-size: 23px;
+    }
+
+    .countrySuggestions {
+        font-size: 20px;
+    }
+}
